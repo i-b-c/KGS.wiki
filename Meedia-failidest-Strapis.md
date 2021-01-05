@@ -2,7 +2,7 @@
 
 on kaust Strapis, kuhu saate üles laadida pildid, mida kasutada erinevate objektide juures.
 
-* enne lisa pildid kausta ja 
+* enne lisa pildid kausta (Media Library) ja 
 * hiljem lisa soovitud objektile.
 
 Tähelepanekuid:
