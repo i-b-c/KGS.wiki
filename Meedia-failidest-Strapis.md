@@ -3,9 +3,9 @@
 Pilte saab lisada Media Library pluginast või otse erinevate pilti componenti sisaldavate Collection type-ide kaartilt ( nt Artikli kaardilt)
 
 Pildi lisamisel genereeritakse:
-350x350px suuruses pilt nimega failinimi_350x350
-1400x700 suuruses pilt nimega failinimi_1400x700
-700x1400 suuruses pilt nimega failinimi_700x1400
+* 350x350px suuruses pilt nimega failinimi_350x350
+* 1400x700 suuruses pilt nimega failinimi_1400x700
+* 700x1400 suuruses pilt nimega failinimi_700x1400
 
 Piltide asendamisel vahetatakse välja fail, uusi formaate ei genereerita ja kui pilt on kuhugi juba lingitud on ka seal nüüd uues fail.
 
